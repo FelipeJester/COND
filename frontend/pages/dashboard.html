@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Loja</title>
+    
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Menu Lateral Minimalista -->
+    <aside class="sidebar">
+        <div class="logo">
+            <i class="fas fa-store"></i>
+        </div>
+        <nav class="menu">
+            <a href="#" class="menu-item active" title="Dashboard">
+                <i class="fas fa-chart-line"></i>
+            </a>
+            <a href="#" class="menu-item" title="Cadastro de Produtos">
+                <i class="fas fa-box"></i>
+            </a>
+            <a href="#" class="menu-item" title="Pedidos">
+                <i class="fas fa-shopping-cart"></i>
+            </a>
+            <a href="#" class="menu-item" title="Relatórios">
+                <i class="fas fa-chart-bar"></i>
+            </a>
+            <a href="#" class="menu-item" title="Configurações">
+                <i class="fas fa-cog"></i>
+            </a>
+        </nav>
+        <div class="menu-bottom">
+            <a href="#" class="menu-item" title="Sair">
+                <i class="fas fa-sign-out-alt"></i>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Conteúdo Principal -->
+    <main class="main-content">
+        <!-- Cabeçalho -->
+        <header class="header">
+            <h1>Olá, aqui está o resumo da sua loja</h1>
+            <a href="#" class="btn-adicionar">
+                <i class="fas fa-plus"></i> Adicionar Condicional
+            </a>
+
+        </header>
+
+        <!-- Grid Principal -->
+        <div class="main-grid">
+            <!--  -->
+            <div class="left-column">
+                <!-- faturamento -->
+                <div class="card card-faturamento">
+                    <div class="card-header-inline">
+                        <h3>Faturamento <i class="faturamento "></i></h3>
+                    </div>
+                    <div class="faturamento-content">
+                        <div class="faturamento-info">
+                            <p class="faturamento-value">R$ 51.300,00</p>
+                            <span class="stat-change positive">
+                                <i class="fas fa-arrow-up"></i> 0.2% vs mês passado
+                            </span>
+                        </div>
+                        <div class="faturamento-illustration">
+                            <div class="card-machine">
+                                <div class="machine-screen"></div>
+                                <div class="machine-buttons">
+                                    <span></span><span></span><span></span>
+                                    <span></span><span></span><span></span>
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <div class="machine-card"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- grafico -->
+                <div class="charts-row">
+                    <div class="card chart-card">
+                        <h3>Composição de Faturamento <i class="fas fa-external-link-alt"></i></h3>
+                        <canvas id="compositionChart"></canvas>
+                        <div class="chart-legend">
+                            <span><span class="legend-dot" style="background: #8b5cf6;"></span> Masculino</span>
+                            <span><span class="legend-dot" style="background: #c084fc;"></span> Feminino</span>
+                            <span><span class="legend-dot" style="background: #e9d5ff;"></span> Infantil</span>
+                        </div>
+                    </div>
+
+                    <div class="card chart-card">
+                        <h3>Histórico de Faturamento</h3>
+                        <div class="chart-year">2025</div>
+                        <canvas id="revenueChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Mais Vendidos -->
+                <div class="card chart-card">
+                    <h3>Mais vendidos</h3>
+                    <canvas id="bestSellersChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Coluna direita -->
+            <div class="right-column">
+                <!-- Pedidos -->
+                <div class="card card-small">
+                    <h4>Pedidos</h4>
+                    <div class="card-small-content">
+                        <div class="card-small-icon clipboard">
+                            <div class="clipboard-top"></div>
+                            <div class="clipboard-body">
+                                <div class="clipboard-check"></div>
+                            </div>
+                        </div>
+                        <div class="card-small-info">
+                            <p class="card-small-value">270 Pedidos</p>
+                            <span class="stat-change positive">
+                                <i class="fas fa-arrow-up"></i> 2.3% vs mês passado
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ticket Médio -->
+                <div class="card card-small">
+                    <h4>Ticket Médio</h4>
+                    <div class="card-small-content">
+                        <div class="card-small-icon ticket">
+                            <div class="ticket-paper">
+                                <div class="ticket-lines"></div>
+                            </div>
+                        </div>
+                        <div class="card-small-info">
+                            <p class="card-small-value">R$ 195,00</p>
+                            <span class="stat-change negative">
+                                <i class="fas fa-arrow-down"></i> -2% vs mês passado
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>
